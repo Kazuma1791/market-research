@@ -1,50 +1,50 @@
 {
-  "updated_at": "2026-12-17 01:52:49 UTC",
+  "updated_at": "2026-12-18 00:54:25 UTC",
   "quotes": {
     "NVDA": {
-      "c": NaN,
-      "h": NaN,
-      "l": NaN,
-      "pc": 119.22,
-      "dp": NaN,
-      "dateStr": "2026-12-16",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-16)"
+      "c": 137.77,
+      "h": 138.46,
+      "l": 130.39,
+      "pc": 123.28,
+      "dp": 11.75,
+      "dateStr": "2026-12-17",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-17)"
     },
     "TSLA": {
-      "c": NaN,
-      "h": NaN,
-      "l": NaN,
-      "pc": 366.18,
-      "dp": NaN,
-      "dateStr": "2026-12-16",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-16)"
+      "c": 376.03,
+      "h": 381.1,
+      "l": 371.08,
+      "pc": 363.56,
+      "dp": 3.43,
+      "dateStr": "2026-12-17",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-17)"
     },
     "MU": {
-      "c": NaN,
-      "h": NaN,
-      "l": NaN,
-      "pc": 743.26,
-      "dp": NaN,
-      "dateStr": "2026-12-16",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-16)"
+      "c": 859.81,
+      "h": 863.66,
+      "l": 811.67,
+      "pc": 801.79,
+      "dp": 7.24,
+      "dateStr": "2026-12-17",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-17)"
     },
     "INTC": {
-      "c": NaN,
-      "h": NaN,
-      "l": NaN,
-      "pc": 51.32,
-      "dp": NaN,
-      "dateStr": "2026-12-16",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-16)"
+      "c": 58.59,
+      "h": 58.83,
+      "l": 54.87,
+      "pc": 53.65,
+      "dp": 9.21,
+      "dateStr": "2026-12-17",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-17)"
     },
     "GOOG": {
-      "c": NaN,
-      "h": NaN,
-      "l": NaN,
-      "pc": 258.92,
-      "dp": NaN,
-      "dateStr": "2026-12-16",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-16)"
+      "c": 275.29,
+      "h": 276.49,
+      "l": 266.92,
+      "pc": 261.96,
+      "dp": 5.09,
+      "dateStr": "2026-12-17",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-17)"
     }
   }
 }
