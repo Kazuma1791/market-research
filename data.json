@@ -1,50 +1,50 @@
 {
-  "updated_at": "2026-12-22 02:49:08 UTC",
+  "updated_at": "2026-12-23 01:34:55 UTC",
   "quotes": {
     "NVDA": {
-      "c": 141.44,
-      "h": 145.93,
-      "l": 140.19,
-      "pc": 141.22,
-      "dp": 0.16,
-      "dateStr": "2026-12-21",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-21)"
+      "c": NaN,
+      "h": NaN,
+      "l": NaN,
+      "pc": 141.44,
+      "dp": NaN,
+      "dateStr": "2026-12-22",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-22)"
     },
     "TSLA": {
-      "c": 391.54,
-      "h": 406.2,
-      "l": 391.31,
-      "pc": 393.33,
-      "dp": -0.46,
-      "dateStr": "2026-12-21",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-21)"
+      "c": NaN,
+      "h": NaN,
+      "l": NaN,
+      "pc": 391.54,
+      "dp": NaN,
+      "dateStr": "2026-12-22",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-22)"
     },
     "MU": {
-      "c": 800.0,
-      "h": 807.77,
-      "l": 781.66,
-      "pc": 806.37,
-      "dp": -0.79,
-      "dateStr": "2026-12-21",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-21)"
+      "c": NaN,
+      "h": NaN,
+      "l": NaN,
+      "pc": 800.0,
+      "dp": NaN,
+      "dateStr": "2026-12-22",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-22)"
     },
     "INTC": {
-      "c": 59.2,
-      "h": 59.32,
-      "l": 56.35,
-      "pc": 58.8,
-      "dp": 0.68,
-      "dateStr": "2026-12-21",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-21)"
+      "c": NaN,
+      "h": NaN,
+      "l": NaN,
+      "pc": 59.2,
+      "dp": NaN,
+      "dateStr": "2026-12-22",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-22)"
     },
     "GOOG": {
-      "c": 285.87,
-      "h": 292.66,
-      "l": 284.36,
-      "pc": 278.61,
-      "dp": 2.61,
-      "dateStr": "2026-12-21",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-21)"
+      "c": NaN,
+      "h": NaN,
+      "l": NaN,
+      "pc": 285.87,
+      "dp": NaN,
+      "dateStr": "2026-12-22",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-22)"
     }
   }
 }
