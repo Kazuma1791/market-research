@@ -1,50 +1,50 @@
 {
-  "updated_at": "2026-12-23 01:34:55 UTC",
+  "updated_at": "2026-12-24 01:42:27 UTC",
   "quotes": {
     "NVDA": {
       "c": NaN,
       "h": NaN,
       "l": NaN,
-      "pc": 141.44,
+      "pc": 134.93,
       "dp": NaN,
-      "dateStr": "2026-12-22",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-22)"
+      "dateStr": "2026-12-23",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-23)"
     },
     "TSLA": {
       "c": NaN,
       "h": NaN,
       "l": NaN,
-      "pc": 391.54,
+      "pc": 392.16,
       "dp": NaN,
-      "dateStr": "2026-12-22",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-22)"
+      "dateStr": "2026-12-23",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-23)"
     },
     "MU": {
       "c": NaN,
       "h": NaN,
       "l": NaN,
-      "pc": 800.0,
+      "pc": 773.92,
       "dp": NaN,
-      "dateStr": "2026-12-22",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-22)"
+      "dateStr": "2026-12-23",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-23)"
     },
     "INTC": {
       "c": NaN,
       "h": NaN,
       "l": NaN,
-      "pc": 59.2,
+      "pc": 56.87,
       "dp": NaN,
-      "dateStr": "2026-12-22",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-22)"
+      "dateStr": "2026-12-23",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-23)"
     },
     "GOOG": {
       "c": NaN,
       "h": NaN,
       "l": NaN,
-      "pc": 285.87,
+      "pc": 286.02,
       "dp": NaN,
-      "dateStr": "2026-12-22",
-      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-22)"
+      "dateStr": "2026-12-23",
+      "sourceName": "Yahoo Finance 每日排程抓取 (2026-12-23)"
     }
   }
 }
